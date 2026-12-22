@@ -32,7 +32,7 @@ def application(environ, start_response):
     if environ["REQUEST_METHOD"] == "POST":
         try:
             request_body_size = int(environ.get("CONTENT_LENGTH", 0))
-        except (ValueError):
+        except ValueError:
             request_body_size = 0
         # Read the request body
         request_body = environ["wsgi.input"].read(request_body_size)

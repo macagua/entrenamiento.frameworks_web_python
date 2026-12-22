@@ -87,7 +87,7 @@ Ejecute las validaciones de los hooks del paquete ``pre-commit``, ejecutando el 
 
 ::
 
-  (venv)$ pre-commit run
+  (venv)$ pre-commit run --all
 
 
 Recursos del entrenamiento
